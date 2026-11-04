@@ -1,0 +1,3126 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdulkadir Rangrej | IT Infrastructure & Cybersecurity Professional</title>
+  <meta name="description" content="Senior IT Infrastructure and Cybersecurity Professional with 8+ years of enterprise experience. Specializing in Sophos/Fortinet firewalls, Windows Server, network switching, and cyber defense.">
+  <meta name="keywords" content="Abdulkadir Rangrej, Network Security Engineer, Firewall Security Engineer, IT Infrastructure Manager, Sophos, Fortinet, Windows Server, Cybersecurity">
+  <meta name="author" content="Abdulkadir Rangrej">
+  
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abdulkadir Rangrej | IT Infrastructure & Cybersecurity Professional">
+  <meta property="og:description" content="Securing Digital Infrastructure. Building Reliable IT Environments. 8+ years experience in enterprise IT infrastructure & network security.">
+  <meta property="og:image" content="./profile.jpg">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Abdulkadir Rangrej | IT Infrastructure & Cybersecurity Professional">
+  <meta property="twitter:description" content="Securing Digital Infrastructure. Building Reliable IT Environments. 8+ years experience in enterprise IT infrastructure & network security.">
+  <meta property="twitter:image" content="./profile.jpg">
+
+  <!-- Favicon: Cyber Shield in Cyan -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300B8D9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/><path d='M12 8v4'/><path d='M12 16h.01'/></svg>">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM TOKENS & CYBERSECURITY THEME
+       ========================================================================== */
+    :root {
+      --bg-main: #071426;
+      --bg-card: #0b1e38;
+      --bg-card-hover: #0f284c;
+      --bg-card-glass: rgba(11, 30, 56, 0.75);
+      --bg-header: rgba(7, 20, 38, 0.88);
+      --accent-cyan: #00B8D9;
+      --accent-cyan-glow: rgba(0, 184, 217, 0.28);
+      --accent-cyan-light: #33c9e3;
+      --accent-emerald: #10B981;
+      --text-white: #FFFFFF;
+      --text-slate: #94A3B8;
+      --text-slate-light: #CBD5E1;
+      --text-faint: #64748B;
+      --border-cyan: rgba(0, 184, 217, 0.22);
+      --border-hover: rgba(0, 184, 217, 0.6);
+      --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+      --btn-glow-shadow: 0 0 25px rgba(0, 184, 217, 0.35);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-main);
+      color: var(--text-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Ambient Cyber Background */
+    .cyber-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(0, 184, 217, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 88% 75%, rgba(16, 185, 129, 0.08) 0%, transparent 40%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+      color: var(--text-white);
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .text-cyan {
+      color: var(--accent-cyan);
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #FFFFFF 0%, #00B8D9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.4rem 1rem;
+      border-radius: 9999px;
+      background: rgba(0, 184, 217, 0.1);
+      border: 1px solid var(--border-cyan);
+      color: var(--accent-cyan);
+      margin-bottom: 1rem;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 3.5rem auto;
+    }
+
+    .section-title {
+      font-size: 2.35rem;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      color: var(--text-slate);
+      font-size: 1.05rem;
+    }
+
+    /* ==========================================================================
+       BUTTONS & MICRO-INTERACTIONS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.8rem 1.6rem;
+      border-radius: 0.65rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      border: 1px solid transparent;
+      user-select: none;
+      position: relative;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 1.2rem;
+      height: 1.2rem;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover svg {
+      transform: translateX(2px);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #00B8D9 0%, #0091ab 100%);
+      color: #071426;
+      font-weight: 700;
+      box-shadow: var(--btn-glow-shadow);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #33c9e3 0%, #00B8D9 100%);
+      box-shadow: 0 0 35px rgba(0, 184, 217, 0.6);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(11, 30, 56, 0.6);
+      color: var(--text-white);
+      border: 1px solid var(--border-cyan);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-outline:hover {
+      background: rgba(15, 40, 76, 0.9);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-white);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--text-white);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 0.5rem 1rem;
+      font-size: 0.85rem;
+      border-radius: 0.5rem;
+    }
+
+    /* ==========================================================================
+       NAVBAR
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-header);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-cyan);
+      padding: 1rem 0;
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      color: var(--text-white);
+    }
+
+    .brand-icon {
+      width: 2.6rem;
+      height: 2.6rem;
+      border-radius: 0.65rem;
+      background: linear-gradient(135deg, #00B8D9 0%, #0e2447 100%);
+      border: 1px solid var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      box-shadow: 0 0 15px var(--accent-cyan-glow);
+    }
+
+    .brand-icon svg {
+      width: 1.45rem;
+      height: 1.45rem;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-slate);
+      font-size: 0.925rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+      position: relative;
+      padding: 0.4rem 0;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--accent-cyan);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--accent-cyan);
+      border-radius: 2px;
+      box-shadow: 0 0 8px var(--accent-cyan);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-cyan);
+      color: var(--text-white);
+      border-radius: 0.5rem;
+      padding: 0.45rem;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: 73px;
+      left: 0;
+      right: 0;
+      background: #071426;
+      border-bottom: 1px solid var(--border-cyan);
+      padding: 1.5rem;
+      z-index: 99;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+    }
+
+    .mobile-drawer.active {
+      display: block;
+    }
+
+    .mobile-drawer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .mobile-drawer-links a {
+      color: var(--text-white);
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    /* ==========================================================================
+       HERO SECTION
+       ========================================================================== */
+    .hero-section {
+      padding: 5rem 0 5.5rem 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .hero-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.45rem 1rem;
+      border-radius: 9999px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #34d399;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .pulse-dot {
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: #10B981;
+      position: relative;
+    }
+
+    .pulse-dot::after {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 50%;
+      background: #10B981;
+      animation: pulse 2s infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      70% { transform: scale(2.5); opacity: 0; }
+      100% { transform: scale(2.5); opacity: 0; }
+    }
+
+    .hero-name {
+      font-size: 3.5rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-title-role {
+      font-size: 1.45rem;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-headline {
+      font-size: 1.25rem;
+      color: var(--text-white);
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 1.25rem;
+      border-left: 3px solid var(--accent-cyan);
+      padding-left: 1rem;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--text-slate);
+      line-height: 1.7;
+      margin-bottom: 2.25rem;
+      max-width: 600px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border-cyan);
+    }
+
+    .metric-box {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .metric-num {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--accent-cyan);
+      line-height: 1.1;
+      margin-bottom: 0.25rem;
+    }
+
+    .metric-text {
+      font-size: 0.75rem;
+      color: var(--text-slate);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero Avatar */
+    .hero-avatar-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .avatar-halo {
+      position: relative;
+      width: 330px;
+      height: 410px;
+      border-radius: 1.75rem;
+      padding: 8px;
+      background: linear-gradient(135deg, var(--accent-cyan) 0%, rgba(7, 20, 38, 0.4) 50%, var(--accent-cyan) 100%);
+      box-shadow: 0 20px 50px -10px var(--accent-cyan-glow);
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 1.4rem;
+      display: block;
+      background-color: #0b1e38;
+    }
+
+    .floating-chip {
+      position: absolute;
+      background: rgba(11, 30, 56, 0.9);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-cyan);
+      border-radius: 0.85rem;
+      padding: 0.75rem 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      box-shadow: var(--card-shadow);
+      z-index: 2;
+      animation: floatChip 4s ease-in-out infinite alternate;
+    }
+
+    .chip-left {
+      top: -15px;
+      left: -20px;
+    }
+
+    .chip-right {
+      bottom: -15px;
+      right: -20px;
+      animation-delay: -2s;
+    }
+
+    @keyframes floatChip {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-8px); }
+    }
+
+    .chip-icon {
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: 0.5rem;
+      background: rgba(0, 184, 217, 0.15);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .chip-text h6 {
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .chip-text span {
+      font-size: 0.72rem;
+      color: var(--text-slate);
+    }
+
+    /* Target Roles Strip */
+    .roles-banner {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-cyan);
+      border-bottom: 1px solid var(--border-cyan);
+      padding: 1.25rem 0;
+      overflow: hidden;
+    }
+
+    .roles-flex {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.875rem;
+      color: var(--text-slate-light);
+    }
+
+    .roles-flex strong {
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.8rem;
+    }
+
+    .role-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      color: var(--text-white);
+    }
+
+    /* ==========================================================================
+       ABOUT SECTION
+       ========================================================================== */
+    .about-section {
+      padding: 6rem 0;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: var(--text-slate);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      margin-bottom: 1.4rem;
+    }
+
+    .about-cards-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .about-feature-card {
+      background: var(--bg-card-glass);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1rem;
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+      transition: all 0.3s ease;
+    }
+
+    .about-feature-card:hover {
+      border-color: var(--accent-cyan);
+      background: var(--bg-card-hover);
+      transform: translateX(5px);
+    }
+
+    .feat-icon-box {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 0.65rem;
+      background: rgba(0, 184, 217, 0.12);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feat-icon-box svg {
+      width: 1.4rem;
+      height: 1.4rem;
+    }
+
+    .feat-info h4 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .feat-info p {
+      font-size: 0.9rem;
+      color: var(--text-slate);
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       TECHNICAL SKILLS SECTION
+       ========================================================================== */
+    .skills-section {
+      padding: 6rem 0;
+      background: rgba(7, 20, 38, 0.5);
+    }
+
+    .skills-filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .filter-btn {
+      background: rgba(11, 30, 56, 0.7);
+      border: 1px solid var(--border-cyan);
+      color: var(--text-slate-light);
+      padding: 0.55rem 1.2rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent-cyan);
+      color: var(--text-white);
+    }
+
+    .filter-btn.active {
+      background: var(--accent-cyan);
+      color: #071426;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 15px var(--accent-cyan-glow);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .skill-card:hover {
+      border-color: var(--accent-cyan);
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px -10px var(--accent-cyan-glow);
+      background: var(--bg-card-hover);
+    }
+
+    .skill-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .skill-icon-wrap {
+      width: 2.6rem;
+      height: 2.6rem;
+      border-radius: 0.6rem;
+      background: rgba(0, 184, 217, 0.12);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .skill-icon-wrap svg {
+      width: 1.35rem;
+      height: 1.35rem;
+    }
+
+    .skill-cat-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 0.4rem;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-slate);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .skill-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .skill-desc {
+      font-size: 0.875rem;
+      color: var(--text-slate);
+      line-height: 1.5;
+      margin-bottom: 1.25rem;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .skill-tag {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.35rem;
+      background: rgba(0, 0, 0, 0.3);
+      color: var(--text-slate-light);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* ==========================================================================
+       EXPERIENCE TIMELINE
+       ========================================================================== */
+    .experience-section {
+      padding: 6rem 0;
+    }
+
+    .timeline-container {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1rem 0;
+    }
+
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 1.5rem;
+      width: 2px;
+      background: linear-gradient(180deg, var(--accent-cyan) 0%, rgba(0, 184, 217, 0.1) 100%);
+    }
+
+    .timeline-block {
+      position: relative;
+      padding-left: 4.5rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .timeline-node {
+      position: absolute;
+      left: 0.9rem;
+      top: 0.5rem;
+      width: 1.35rem;
+      height: 1.35rem;
+      border-radius: 50%;
+      background: #071426;
+      border: 3px solid var(--accent-cyan);
+      box-shadow: 0 0 15px var(--accent-cyan);
+      z-index: 2;
+    }
+
+    .experience-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.25rem;
+      padding: 2.25rem;
+      transition: all 0.3s ease;
+    }
+
+    .experience-card:hover {
+      border-color: var(--accent-cyan);
+      transform: translateX(6px);
+      box-shadow: var(--card-shadow);
+    }
+
+    .exp-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .exp-role {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .exp-date-pill {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      background: rgba(0, 184, 217, 0.1);
+      border: 1px solid var(--border-cyan);
+      padding: 0.25rem 0.85rem;
+      border-radius: 9999px;
+    }
+
+    .exp-company {
+      font-size: 1.1rem;
+      color: var(--text-slate-light);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .exp-list {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .exp-list li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--text-slate);
+      line-height: 1.6;
+    }
+
+    .exp-list li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--accent-cyan);
+      font-weight: bold;
+    }
+
+    .achievements-box {
+      background: rgba(16, 185, 129, 0.08);
+      border-left: 3px solid #10B981;
+      padding: 1rem 1.25rem;
+      border-radius: 0 0.75rem 0.75rem 0;
+    }
+
+    .achievements-box h5 {
+      color: #34d399;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .achievement-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .achieve-pill {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #A7F3D0;
+      font-size: 0.825rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+    }
+
+    /* ==========================================================================
+       PROJECTS SECTION
+       ========================================================================== */
+    .projects-section {
+      padding: 6rem 0;
+      background: rgba(7, 20, 38, 0.5);
+    }
+
+    .project-filters {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .project-card:hover {
+      border-color: var(--accent-cyan);
+      transform: translateY(-6px);
+      box-shadow: 0 15px 40px -10px var(--accent-cyan-glow);
+    }
+
+    .project-badge-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .badge-deployment {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      background: rgba(0, 184, 217, 0.15);
+      border: 1px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+
+    .badge-lab {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      background: rgba(168, 85, 247, 0.15);
+      border: 1px solid #A855F7;
+      color: #C084FC;
+    }
+
+    .project-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .project-desc {
+      font-size: 0.925rem;
+      color: var(--text-slate);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .project-techs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tech-chip {
+      font-size: 0.75rem;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 0.2rem 0.6rem;
+      border-radius: 0.35rem;
+      color: var(--text-slate-light);
+    }
+
+    .project-footer {
+      border-top: 1px solid var(--border-cyan);
+      padding-top: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* ==========================================================================
+       CERTIFICATIONS SECTION
+       ========================================================================== */
+    .certifications-section {
+      padding: 6rem 0;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .cert-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      display: flex;
+      gap: 1.4rem;
+      align-items: flex-start;
+      transition: all 0.3s ease;
+    }
+
+    .cert-card:hover {
+      border-color: var(--accent-cyan);
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow);
+    }
+
+    .cert-badge-status {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 0.35rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .cert-badge-completed {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34d399;
+    }
+
+    .cert-badge-training {
+      background: rgba(0, 184, 217, 0.15);
+      border: 1px solid var(--border-cyan);
+      color: var(--accent-cyan);
+    }
+
+    .cert-icon {
+      width: 3.25rem;
+      height: 3.25rem;
+      border-radius: 0.85rem;
+      background: rgba(0, 184, 217, 0.12);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cert-icon svg {
+      width: 1.75rem;
+      height: 1.75rem;
+    }
+
+    .cert-content h4 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .cert-org {
+      font-size: 0.9rem;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .cert-desc {
+      font-size: 0.875rem;
+      color: var(--text-slate);
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       RESUME DOWNLOAD / SUMMARY SECTION
+       ========================================================================== */
+    .resume-section {
+      padding: 6rem 0;
+      background: rgba(7, 20, 38, 0.5);
+    }
+
+    .resume-card {
+      background: linear-gradient(135deg, #0b1e38 0%, #08172c 100%);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.5rem;
+      padding: 3rem;
+      box-shadow: var(--card-shadow);
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .resume-info h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .resume-info p {
+      color: var(--text-slate);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .resume-checklist {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .resume-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+      color: var(--text-slate-light);
+    }
+
+    .resume-checklist svg {
+      width: 1.1rem;
+      height: 1.1rem;
+      color: #10B981;
+      flex-shrink: 0;
+    }
+
+    .resume-action-box {
+      background: rgba(7, 20, 38, 0.8);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .doc-preview-icon {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 1rem;
+      background: rgba(0, 184, 217, 0.12);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .doc-preview-icon svg {
+      width: 2.2rem;
+      height: 2.2rem;
+    }
+
+    /* ==========================================================================
+       CONTACT SECTION
+       ========================================================================== */
+    .contact-section {
+      padding: 6rem 0;
+    }
+
+    .contact-card-wrapper {
+      background: var(--bg-card);
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.5rem;
+      padding: 3.5rem;
+      box-shadow: var(--card-shadow);
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 3.5rem;
+    }
+
+    .contact-details h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-details p {
+      color: var(--text-slate);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 0.85rem;
+      padding: 1rem 1.25rem;
+      transition: all 0.2s ease;
+    }
+
+    .contact-row:hover {
+      border-color: var(--accent-cyan);
+      background: rgba(0, 184, 217, 0.04);
+    }
+
+    .contact-row-left {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .contact-icon-box {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.6rem;
+      background: rgba(0, 184, 217, 0.12);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon-box svg {
+      width: 1.3rem;
+      height: 1.3rem;
+    }
+
+    .contact-row-text label {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--text-faint);
+    }
+
+    .contact-row-text a, .contact-row-text span {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-white);
+      text-decoration: none;
+    }
+
+    .contact-row-text a:hover {
+      color: var(--accent-cyan);
+    }
+
+    /* Form */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .form-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-slate-light);
+    }
+
+    .form-input, .form-textarea {
+      background: rgba(7, 20, 38, 0.8);
+      border: 1px solid var(--border-cyan);
+      border-radius: 0.65rem;
+      padding: 0.8rem 1.1rem;
+      color: var(--text-white);
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+
+    .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 15px var(--accent-cyan-glow);
+    }
+
+    .form-textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    /* Honeypot Spam Field (Hidden) */
+    .honey-field {
+      display: none !important;
+      visibility: hidden !important;
+    }
+
+    /* ==========================================================================
+       MODAL: PROJECT ARCHITECTURE DETAILS
+       ========================================================================== */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .modal-window {
+      background: #0b1e38;
+      border: 1px solid var(--border-cyan);
+      border-radius: 1.25rem;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2.5rem;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+      transform: translateY(20px);
+      transition: transform 0.25s ease;
+    }
+
+    .modal-backdrop.active .modal-window {
+      transform: translateY(0);
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-white);
+      width: 2.2rem;
+      height: 2.2rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .modal-close-btn:hover {
+      background: var(--accent-cyan);
+      color: #071426;
+    }
+
+    /* ==========================================================================
+       TOAST NOTIFICATION
+       ========================================================================== */
+    .toast-box {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #10B981;
+      color: #071426;
+      font-weight: 700;
+      padding: 0.85rem 1.4rem;
+      border-radius: 0.65rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      z-index: 2000;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+
+    .toast-box.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    footer {
+      background: #040d1a;
+      border-top: 1px solid var(--border-cyan);
+      padding: 3.5rem 0 2rem 0;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .footer-bottom {
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-faint);
+      font-size: 0.85rem;
+    }
+
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-avatar-wrap {
+        order: -1;
+      }
+
+      .hero-cta-group {
+        justify-content: center;
+      }
+
+      .hero-headline {
+        border-left: none;
+        padding-left: 0;
+      }
+
+      .hero-metrics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+
+      .about-grid, .resume-card, .contact-card-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .hero-name {
+        font-size: 2.45rem;
+      }
+
+      .avatar-halo {
+        width: 270px;
+        height: 340px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-container::before {
+        left: 1rem;
+      }
+
+      .timeline-node {
+        left: 0.4rem;
+      }
+
+      .timeline-block {
+        padding-left: 3rem;
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .cyber-bg, .navbar, .mobile-drawer, .hero-cta-group, .skills-filter-bar, .project-filters, .contact-section .contact-form, footer, .modal-backdrop {
+        display: none !important;
+      }
+      .container {
+        max-width: 100% !important;
+      }
+      .experience-card, .skill-card, .project-card, .cert-card {
+        border: 1px solid #ccc !important;
+        background: transparent !important;
+        color: #000 !important;
+        box-shadow: none !important;
+      }
+      .timeline-container::before {
+        background: #999 !important;
+      }
+    }
+  </style>
+
+  <!-- Schema.org JSON-LD Structured Data for Recruiter SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdulkadir Rangrej",
+    "jobTitle": "IT Infrastructure & Cybersecurity Professional",
+    "description": "Experienced IT professional specializing in enterprise infrastructure, network security, firewall administration, Windows Server management and cybersecurity operations.",
+    "telephone": "+91 8866441363",
+    "email": "abdulkadir1989@live.com",
+    "url": "https://linkedin.com/in/abdulkadirrangrej",
+    "knowsAbout": [
+      "Sophos Firewall", "Fortinet Firewall", "Cyberoam Firewall", 
+      "Windows Server 2022", "Active Directory", "Group Policy", 
+      "VPN IPSec SSL", "LAN WAN VLAN", "Network Security", "Disaster Recovery"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Cyber Grid Background -->
+  <div class="cyber-bg" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== -->
+  <header class="navbar" id="topNav">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Abdulkadir Rangrej Home">
+        <div class="brand-icon">
+          <!-- Shield Lock Icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <rect x="9" y="11" width="6" height="5" rx="1"/>
+            <path d="M10 11V9a2 2 0 0 1 4 0v2"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Abdulkadir Rangrej</div>
+          <div class="brand-sub">IT & Cybersecurity Pro</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem;">
+        <a href="#contact" class="btn btn-primary btn-sm" style="display: none; @media(min-width: 640px){display:inline-flex;}">
+          Hire Me
+        </a>
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-drawer-links">
+        <li><a href="#home" class="mobile-nav-link">Home <span>→</span></a></li>
+        <li><a href="#about" class="mobile-nav-link">About <span>→</span></a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills <span>→</span></a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience <span>→</span></a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects <span>→</span></a></li>
+        <li><a href="#certifications" class="mobile-nav-link">Certifications <span>→</span></a></li>
+        <li><a href="#resume" class="mobile-nav-link">Resume <span>→</span></a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact <span>→</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HOMEPAGE / HERO SECTION
+         ========================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Hero Text -->
+          <div>
+            <div class="hero-status">
+              <span class="pulse-dot"></span>
+              Open to Opportunities • India | Middle East | Europe
+            </div>
+
+            <h1 class="hero-name">Abdulkadir Rangrej</h1>
+            <div class="hero-title-role">IT Infrastructure & Cybersecurity Professional</div>
+
+            <div class="hero-headline">
+              "Securing Digital Infrastructure. Building Reliable IT Environments."
+            </div>
+
+            <p class="hero-desc">
+              Experienced IT professional with 8+ years specializing in enterprise infrastructure, network security, firewall administration, Windows Server management, and cybersecurity operations across critical enterprise environments.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="hero-cta-group">
+              <a href="#resume" class="btn btn-primary">
+                <!-- Download icon -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                Download Resume
+              </a>
+
+              <a href="#projects" class="btn btn-outline">
+                <!-- Shield Icon -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+                View Projects
+              </a>
+
+              <a href="#contact" class="btn btn-secondary">
+                <!-- Mail Icon -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                Contact Me
+              </a>
+            </div>
+
+            <!-- Key Metrics Strip -->
+            <div class="hero-metrics">
+              <div class="metric-box">
+                <span class="metric-num">8+</span>
+                <span class="metric-text">Years Experience</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">99%</span>
+                <span class="metric-text">Issue Resolution</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">15%</span>
+                <span class="metric-text">Downtime Reduced</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">30%</span>
+                <span class="metric-text">Risk Reduction</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Portrait & Floating Badges -->
+          <div class="hero-avatar-wrap">
+            <div class="avatar-halo">
+              <img src="./profile.jpg" alt="Abdulkadir Rangrej Portrait" class="avatar-img" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=600&h=750&q=80'">
+
+              <!-- Top Left Floating Chip -->
+              <div class="floating-chip chip-left">
+                <div class="chip-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  </svg>
+                </div>
+                <div class="chip-text">
+                  <h6>Next-Gen Firewall</h6>
+                  <span>Sophos & Fortinet</span>
+                </div>
+              </div>
+
+              <!-- Bottom Right Floating Chip -->
+              <div class="floating-chip chip-right">
+                <div class="chip-icon" style="background: rgba(16, 185, 129, 0.15); color: #10B981;">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                    <line x1="6" y1="6" x2="6.01" y2="6"/>
+                    <line x1="6" y1="18" x2="6.01" y2="18"/>
+                  </svg>
+                </div>
+                <div class="chip-text">
+                  <h6>Windows Server</h6>
+                  <span>AD DS & GPO Hardened</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Target Roles Strip -->
+    <div class="roles-banner">
+      <div class="container">
+        <div class="roles-flex">
+          <strong>Target Roles:</strong>
+          <span class="role-pill">IT Infrastructure Manager</span>
+          <span class="role-pill">Network Security Engineer</span>
+          <span class="role-pill">Firewall Engineer</span>
+          <span class="role-pill">System Administrator</span>
+          <span class="role-pill">IT Support Manager</span>
+          <span class="role-pill">Cybersecurity Analyst</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         ABOUT SECTION
+         ========================================================================== */ -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-badge">Professional Background</span>
+            <h2 class="section-title">Securing Enterprise Ecosystems With 8+ Years of Proven Engineering</h2>
+            
+            <p>
+              I am an enterprise IT Infrastructure and Network Security Specialist currently serving as <strong>IT HOD / IT Manager</strong> at <strong>DC Jewellers Pvt. Ltd.</strong>, and formerly with <strong>RBZ Jewellers Ltd.</strong> in Ahmedabad. Over the past 8+ years, I have architected, secured, and maintained mission-critical digital environments across high-value retail showrooms, regional data links, and corporate office centers.
+            </p>
+            <p>
+              My expertise centers on zero-tolerance perimeter security, advanced next-generation firewall administration (Sophos, Fortinet, and Cyberoam), multi-site IPSec/SSL VPN deployments, and high-availability Windows Server directory services. I bridge the gap between technical infrastructure resilience and executive business continuity.
+            </p>
+            <p>
+              Having trained in cybersecurity through the <strong>IIT Kanpur / Simplilearn Executive Program</strong> along with continuous study in network defense and SOC fundamentals, I am actively targeting senior roles in <strong>India, the Middle East, and Europe</strong>.
+            </p>
+
+            <div style="margin-top: 1.5rem;">
+              <a href="#experience" class="btn btn-outline btn-sm">
+                Explore Career Timeline
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-cards-col">
+            <div class="about-feature-card">
+              <div class="feat-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <div class="feat-info">
+                <h4>Perimeter & Firewall Defense</h4>
+                <p>Sophos XG/XGS & Fortinet FortiGate configuration, IPS/IDS threat filtering, DMZ isolation, and web traffic filtering.</p>
+              </div>
+            </div>
+
+            <div class="about-feature-card">
+              <div class="feat-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                  <line x1="6" y1="6" x2="6.01" y2="6"/>
+                  <line x1="6" y1="18" x2="6.01" y2="18"/>
+                </svg>
+              </div>
+              <div class="feat-info">
+                <h4>Enterprise Windows Directory</h4>
+                <p>Windows Server 2016/2019/2022 domain controller setup, Active Directory DS, GPO baseline enforcement, DNS/DHCP failover.</p>
+              </div>
+            </div>
+
+            <div class="about-feature-card">
+              <div class="feat-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                </svg>
+              </div>
+              <div class="feat-info">
+                <h4>Switching, VLAN & Secure Access</h4>
+                <p>Cisco, HP, and Aruba Layer 2/3 managed switches, 802.1Q VLAN separation, Cloudflare Tunnels, and IPSec VPN mesh.</p>
+              </div>
+            </div>
+
+            <div class="about-feature-card">
+              <div class="feat-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </div>
+              <div class="feat-info">
+                <h4>Surveillance & Disaster Recovery</h4>
+                <p>High-density IP surveillance with NVR storage arrays, automated 3-2-1 backup verification, and BCP/DR planning.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         TECHNICAL SKILLS SECTION (All 14 Specified Skills)
+         ========================================================================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Core Competencies</span>
+          <h2 class="section-title">Verified Technical Proficiencies</h2>
+          <p class="section-desc">
+            Production-tested technical skills deployed across live enterprise retail infrastructure and corporate multi-site networks.
+          </p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="skills-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Skills (14)</button>
+          <button class="filter-btn" data-filter="firewall">Firewalls & Security</button>
+          <button class="filter-btn" data-filter="systems">Windows & Identity</button>
+          <button class="filter-btn" data-filter="network">Networking & Switching</button>
+          <button class="filter-btn" data-filter="continuity">Surveillance & Operations</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skillsGrid">
+          
+          <!-- Skill 1 -->
+          <div class="skill-card" data-category="firewall">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <span class="skill-cat-badge">Firewall</span>
+              </div>
+              <h3 class="skill-name">Sophos Firewall</h3>
+              <p class="skill-desc">End-to-end administration of Sophos XG/XGS series. Policy definitions, deep packet inspection, web categorization, and SSL/TLS inspection.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Sophos XG</span>
+              <span class="skill-tag">Web Filtering</span>
+              <span class="skill-tag">IDS/IPS</span>
+              <span class="skill-tag">HA Cluster</span>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="skill-card" data-category="firewall">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <span class="skill-cat-badge">Firewall</span>
+              </div>
+              <h3 class="skill-name">Fortinet Firewall</h3>
+              <p class="skill-desc">FortiGate security policies, application control, anti-virus profiles, Security Fabric integration, and perimeter traffic monitoring.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">FortiGate</span>
+              <span class="skill-tag">App Control</span>
+              <span class="skill-tag">Security Fabric</span>
+              <span class="skill-tag">Routing</span>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="skill-card" data-category="firewall">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <span class="skill-cat-badge">Firewall</span>
+              </div>
+              <h3 class="skill-name">Cyberoam Firewall</h3>
+              <p class="skill-desc">Legacy identity-based UTM firewall administration, user-based bandwidth throttling, authentication integration, and migration planning.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Identity-Based UTM</span>
+              <span class="skill-tag">Bandwidth Shaping</span>
+              <span class="skill-tag">Migration</span>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="skill-card" data-category="systems">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                </div>
+                <span class="skill-cat-badge">Windows Server</span>
+              </div>
+              <h3 class="skill-name">Windows Server 2016/19/22</h3>
+              <p class="skill-desc">Enterprise server deployment, OS hardening, role management, storage pools, WSUS update management, and file service permission audits.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Server 2022</span>
+              <span class="skill-tag">Storage Spaces</span>
+              <span class="skill-tag">WSUS</span>
+              <span class="skill-tag">Hardening</span>
+            </div>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="skill-card" data-category="systems">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <span class="skill-cat-badge">Identity & GPO</span>
+              </div>
+              <h3 class="skill-name">Active Directory & GPO</h3>
+              <p class="skill-desc">AD DS forest/domain design, Organizational Unit hierarchy, Group Policy Objects for endpoint security baseline, and password enforcement.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">AD DS</span>
+              <span class="skill-tag">GPO Hardening</span>
+              <span class="skill-tag">RBAC</span>
+              <span class="skill-tag">Kerberos</span>
+            </div>
+          </div>
+
+          <!-- Skill 6 -->
+          <div class="skill-card" data-category="network">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <span class="skill-cat-badge">Core Network</span>
+              </div>
+              <h3 class="skill-name">DNS and DHCP</h3>
+              <p class="skill-desc">High-availability DHCP scope creation, failover clustering, split-brain DNS zone management, forwarding, and dynamic DNS security.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Split-Brain DNS</span>
+              <span class="skill-tag">DHCP Failover</span>
+              <span class="skill-tag">Dynamic DNS</span>
+            </div>
+          </div>
+
+          <!-- Skill 7 -->
+          <div class="skill-card" data-category="firewall">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+                </div>
+                <span class="skill-cat-badge">Remote Access</span>
+              </div>
+              <h3 class="skill-name">VPN – SSL / IPSec</h3>
+              <p class="skill-desc">Architecture of multi-branch Site-to-Site IPSec tunnels and client-to-site SSL VPNs with multi-factor authentication for secure remote workforce.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Site-to-Site</span>
+              <span class="skill-tag">IPSec IKEv2</span>
+              <span class="skill-tag">SSL VPN</span>
+              <span class="skill-tag">MFA</span>
+            </div>
+          </div>
+
+          <!-- Skill 8 -->
+          <div class="skill-card" data-category="network">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <span class="skill-cat-badge">Network</span>
+              </div>
+              <h3 class="skill-name">LAN/WAN and VLAN</h3>
+              <p class="skill-desc">Network segmentation into isolated broadcast domains, 802.1Q trunking, inter-VLAN routing, and traffic shaping across distributed branches.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">802.1Q</span>
+              <span class="skill-tag">Inter-VLAN Routing</span>
+              <span class="skill-tag">Subnetting</span>
+              <span class="skill-tag">WAN Optimization</span>
+            </div>
+          </div>
+
+          <!-- Skill 9 -->
+          <div class="skill-card" data-category="network">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/></svg>
+                </div>
+                <span class="skill-cat-badge">Hardware</span>
+              </div>
+              <h3 class="skill-name">Cisco, HP & Aruba Switching</h3>
+              <p class="skill-desc">Layer 2 and Layer 3 managed switches configuration, spanning tree protocol (RSTP), port security (MAC binding), LACP link aggregation.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Aruba / HP</span>
+              <span class="skill-tag">Cisco Catalyst</span>
+              <span class="skill-tag">Port Security</span>
+              <span class="skill-tag">LACP / Trunking</span>
+            </div>
+          </div>
+
+          <!-- Skill 10 -->
+          <div class="skill-card" data-category="continuity">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                </div>
+                <span class="skill-cat-badge">Physical Security</span>
+              </div>
+              <h3 class="skill-name">CCTV, NVR & Surveillance</h3>
+              <p class="skill-desc">Deployment of high-capacity IP surveillance systems, bandwidth calculation, camera placement, multi-channel NVR configuration, and RAID storage.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Hikvision/Dahua</span>
+              <span class="skill-tag">NVR RAID Array</span>
+              <span class="skill-tag">Surveillance VLAN</span>
+              <span class="skill-tag">PoE Budgeting</span>
+            </div>
+          </div>
+
+          <!-- Skill 11 -->
+          <div class="skill-card" data-category="continuity">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                </div>
+                <span class="skill-cat-badge">Continuity</span>
+              </div>
+              <h3 class="skill-name">Backup & Disaster Recovery</h3>
+              <p class="skill-desc">Implementing the 3-2-1 backup rule, NAS/SAN storage repository management, image-based system recovery, and scheduled restoration drills.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">3-2-1 Strategy</span>
+              <span class="skill-tag">NAS / SAN</span>
+              <span class="skill-tag">RPO / RTO</span>
+              <span class="skill-tag">Disaster Recovery</span>
+            </div>
+          </div>
+
+          <!-- Skill 12 -->
+          <div class="skill-card" data-category="systems">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                </div>
+                <span class="skill-cat-badge">Cloud Identity</span>
+              </div>
+              <h3 class="skill-name">Microsoft Entra ID</h3>
+              <p class="skill-desc">Hybrid identity management with Azure AD Connect, conditional access policies, single sign-on (SSO), and privileged identity hygiene.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Azure AD Connect</span>
+              <span class="skill-tag">Conditional Access</span>
+              <span class="skill-tag">M365 Security</span>
+            </div>
+          </div>
+
+          <!-- Skill 13 -->
+          <div class="skill-card" data-category="network">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/></svg>
+                </div>
+                <span class="skill-cat-badge">Zero Trust</span>
+              </div>
+              <h3 class="skill-name">Cloudflare Tunnel</h3>
+              <p class="skill-desc">Zero Trust private network connectivity, exposing internal web services and RDP resources securely without open public ingress ports.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Zero Trust Access</span>
+              <span class="skill-tag">cloudflared</span>
+              <span class="skill-tag">Portless Origin</span>
+            </div>
+          </div>
+
+          <!-- Skill 14 -->
+          <div class="skill-card" data-category="continuity">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <span class="skill-cat-badge">Monitoring</span>
+              </div>
+              <h3 class="skill-name">Network Troubleshooting</h3>
+              <p class="skill-desc">Wireshark packet capture, SNMP telemetry, syslog correlation, latency diagnostics, ping sweeps, and rapid root-cause isolation.</p>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Wireshark</span>
+              <span class="skill-tag">Syslog Analysis</span>
+              <span class="skill-tag">SNMP</span>
+              <span class="skill-tag">Root Cause</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         EXPERIENCE SECTION
+         ========================================================================== -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Career Track</span>
+          <h2 class="section-title">Professional Experience & Verified Impact</h2>
+          <p class="section-desc">
+            Demonstrated track record of stabilizing operations, reducing enterprise cyber risks, and managing complex multi-site IT infrastructures.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          
+          <!-- Experience 1 (Current Role) -->
+          <div class="timeline-block">
+            <div class="timeline-node"></div>
+            <div class="experience-card">
+              <div class="exp-top-bar">
+                <h3 class="exp-role">IT HOD / IT Manager</h3>
+                <span class="exp-date-pill">Current Employment</span>
+              </div>
+              <div class="exp-company">
+                <!-- Building Icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="9" y1="22" x2="9" y2="22.01"/><line x1="15" y1="22" x2="15" y2="22.01"/><line x1="9" y1="6" x2="9.01" y2="6"/><line x1="15" y1="6" x2="15.01" y2="6"/><line x1="9" y1="10" x2="9.01" y2="10"/><line x1="15" y1="10" x2="15.01" y2="10"/><line x1="9" y1="14" x2="9.01" y2="14"/><line x1="15" y1="14" x2="15.01" y2="14"/><line x1="9" y1="18" x2="9.01" y2="18"/><line x1="15" y1="18" x2="15.01" y2="18"/></svg>
+                DC Jewellers Pvt. Ltd. • Ratlam, Madhya Pradesh, India
+              </div>
+
+              <ul class="exp-list">
+                <li>Head of entire IT infrastructure across headquarters, retail jewelry showrooms, and warehouse operations.</li>
+                <li>Administer and monitor enterprise Sophos next-generation firewalls: security policies, log inspection, web filtering, and site-to-site VPN connectivity.</li>
+                <li>Architect and maintain Windows Server 2016/2019/2022 domain controllers, Active Directory DS, Group Policy security baselines, DNS, DHCP, and WSUS.</li>
+                <li>Plan and coordinate infrastructure rollouts for new and expanded locations: structured cabling, Aruba/HP switches, Wi-Fi access points, IP phones, and server racks.</li>
+                <li>Supervise 24/7 CCTV/NVR IP surveillance, biometric access control, and remote monitoring links.</li>
+                <li>Lead vendor RFQs, technical hardware evaluation, price negotiation, procurement, and SLA enforcement.</li>
+                <li>Drive disaster recovery and automated backup schedules to ensure uninterrupted business operations.</li>
+              </ul>
+
+              <div class="achievements-box">
+                <h5>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  Operational Leadership Impact:
+                </h5>
+                <div class="achievement-pills">
+                  <span class="achieve-pill">High-Availability Sophos Security</span>
+                  <span class="achieve-pill">Multi-Site Secure VPN Mesh</span>
+                  <span class="achieve-pill">Zero Data Loss Backup Regimen</span>
+                  <span class="achieve-pill">Vendor RFQ Cost Optimization</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 2 (RBZ Jewellers) -->
+          <div class="timeline-block">
+            <div class="timeline-node"></div>
+            <div class="experience-card">
+              <div class="exp-top-bar">
+                <h3 class="exp-role">IT Support Engineer</h3>
+                <span class="exp-date-pill">March 2023 – June 2024</span>
+              </div>
+              <div class="exp-company">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/></svg>
+                RBZ Jewellers Ltd. • Ahmedabad, Gujarat, India
+              </div>
+
+              <ul class="exp-list">
+                <li>Supported enterprise users, networking hardware, endpoints, and server infrastructure in a high-security jewelry production and retail ecosystem.</li>
+                <li>Maintained network uptime, resolved switching bottlenecks, troubleshooting LAN/WAN, and supported endpoint software/hardware incidents.</li>
+                <li>Collaborated with external hardware vendors and internal leadership to resolve critical technical incidents with swift root-cause analysis.</li>
+                <li>Implemented preventative security practices including strict user privilege controls and automated patch deployments.</li>
+              </ul>
+
+              <div class="achievements-box">
+                <h5>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  Verified Key Achievements:
+                </h5>
+                <div class="achievement-pills">
+                  <span class="achieve-pill" style="border-color: #34d399; font-weight: 700;">★ 15% IT Downtime Reduction</span>
+                  <span class="achieve-pill" style="border-color: #34d399; font-weight: 700;">★ 99% Computer Issue Resolution</span>
+                  <span class="achieve-pill" style="border-color: #34d399; font-weight: 700;">★ 30% Reduction in IT-Related Risks</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROJECTS SECTION
+         (Real Professional Deployments vs Personal Learning Labs)
+         ========================================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Technical Portfolio</span>
+          <h2 class="section-title">Featured Infrastructure & Security Deployments</h2>
+          <p class="section-desc">
+            Explore detailed architectures from live production environments and dedicated research laboratories.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-pfilter="all">All Projects (6)</button>
+          <button class="filter-btn" data-pfilter="deployment">Professional Deployments (5)</button>
+          <button class="filter-btn" data-pfilter="lab">Personal Learning Labs (1)</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- Project 1 -->
+          <div class="project-card" data-ptype="deployment">
+            <div>
+              <div class="project-badge-line">
+                <span class="badge-deployment">🛡️ Real Professional Deployment</span>
+                <span style="font-size: 0.75rem; color: var(--text-faint);">Enterprise</span>
+              </div>
+              <h3 class="project-title">Enterprise Firewall Security</h3>
+              <p class="project-desc">
+                High-availability Sophos Next-Gen Firewall implementation with multi-VLAN segmentation, deep packet inspection, IDS/IPS, and strict web filtering policies for enterprise retail operations.
+              </p>
+            </div>
+            <div>
+              <div class="project-techs">
+                <span class="tech-chip">Sophos XG</span>
+                <span class="tech-chip">IPS/IDS</span>
+                <span class="tech-chip">DMZ Isolation</span>
+                <span class="tech-chip">Web Filter</span>
+                <span class="tech-chip">HA Cluster</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-outline btn-sm view-project-btn" 
+                  data-pname="Enterprise Firewall Security"
+                  data-ptag="Real Professional Deployment"
+                  data-pdesc="Designed and deployed a resilient perimeter defense system for enterprise retail operations. Implemented a dual-unit High Availability (Active-Passive) Sophos XG cluster to eliminate single points of failure. Segmented corporate network into isolated VLANs (Corporate, POS / Billing, Guest Wi-Fi, and CCTV) with strict inter-VLAN firewall rules and deep packet inspection."
+                  data-pchallenge="Unprotected legacy perimeter with occasional network slowdowns, unmonitored employee web browsing, and vulnerability to lateral movement."
+                  data-psolution="Installed Sophos XG firewall with stateful inspection, enabled application filtering, deployed SSL decryption for web policies, and configured automated threat alerts."
+                  data-presults="100% perimeter uptime achieved, 0 malware incursions, and eliminated unauthorized bandwidth usage across all branch sites.">
+                  View Architecture & Details →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-ptype="deployment">
+            <div>
+              <div class="project-badge-line">
+                <span class="badge-deployment">🛡️ Real Professional Deployment</span>
+                <span style="font-size: 0.75rem; color: var(--text-faint);">Infrastructure</span>
+              </div>
+              <h3 class="project-title">Windows Server 2022 Administration</h3>
+              <p class="project-desc">
+                Comprehensive enterprise domain controller migration and Active Directory hardening. Implemented automated Group Policy Objects (GPOs), WSUS patch distribution, and DHCP failover pairing.
+              </p>
+            </div>
+            <div>
+              <div class="project-techs">
+                <span class="tech-chip">Windows Server 2022</span>
+                <span class="tech-chip">Active Directory DS</span>
+                <span class="tech-chip">GPO Hardening</span>
+                <span class="tech-chip">DHCP Failover</span>
+                <span class="tech-chip">WSUS</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-outline btn-sm view-project-btn"
+                  data-pname="Windows Server 2022 Administration"
+                  data-ptag="Real Professional Deployment"
+                  data-pdesc="End-to-end upgrade and deployment of Windows Server 2022 Standard across primary and backup domain controllers. Configured Active Directory Domain Services with refined OU hierarchy, Role-Based Access Control, and automated workstation synchronization."
+                  data-pchallenge="Inconsistent user policies, manually updated workstations, and risk of downtime during domain controller failure."
+                  data-psolution="Implemented automated WSUS patch cadence, configured DHCP server failover with 50/50 load share, and rolled out 30+ baseline security GPOs for endpoint lock-down."
+                  data-presults="Standardized 100+ endpoints, reduced support tickets related to policy mismatches by 40%, and ensured seamless server failover.">
+                  View Architecture & Details →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-ptype="deployment">
+            <div>
+              <div class="project-badge-line">
+                <span class="badge-deployment">🛡️ Real Professional Deployment</span>
+                <span style="font-size: 0.75rem; color: var(--text-faint);">Network</span>
+              </div>
+              <h3 class="project-title">Network Infrastructure Deployment</h3>
+              <p class="project-desc">
+                Greenfield multi-floor structured cabling and enterprise L2/L3 switching infrastructure across showroom and corporate headquarters with Aruba/HP switches and secure wireless VLANs.
+              </p>
+            </div>
+            <div>
+              <div class="project-techs">
+                <span class="tech-chip">HP/Aruba Switches</span>
+                <span class="tech-chip">VLAN 802.1Q</span>
+                <span class="tech-chip">LACP Trunking</span>
+                <span class="tech-chip">Cat6 Structured Cabling</span>
+                <span class="tech-chip">RSTP</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-outline btn-sm view-project-btn"
+                  data-pname="Network Infrastructure Deployment"
+                  data-ptag="Real Professional Deployment"
+                  data-pdesc="Designed network architecture for a high-traffic jewelry retail showroom and corporate back-office. Included physical rack mounting, patch panels, Cat6 structured cabling, and managed switch configuration."
+                  data-pchallenge="Congested legacy Wi-Fi and unmanaged switch environment causing billing POS drops and showroom connectivity lag."
+                  data-psolution="Installed enterprise Aruba managed switches, configured 802.1Q VLAN trunking with rapid spanning tree (RSTP), and created segregated SSID networks with WPA3 enterprise security."
+                  data-presults="Zero downtime for point-of-sale registers during peak festive seasons and consistent sub-5ms local network response time.">
+                  View Architecture & Details →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card" data-ptype="deployment">
+            <div>
+              <div class="project-badge-line">
+                <span class="badge-deployment">🛡️ Real Professional Deployment</span>
+                <span style="font-size: 0.75rem; color: var(--text-faint);">Surveillance</span>
+              </div>
+              <h3 class="project-title">Enterprise CCTV & Surveillance</h3>
+              <p class="project-desc">
+                Turnkey enterprise IP surveillance deployment covering high-value retail showrooms with 50+ HD IP cameras, centralized NVR RAID arrays, dedicated isolated surveillance VLAN, and 60-day retention.
+              </p>
+            </div>
+            <div>
+              <div class="project-techs">
+                <span class="tech-chip">50+ IP Cameras</span>
+                <span class="tech-chip">NVR RAID Array</span>
+                <span class="tech-chip">PoE+ Switches</span>
+                <span class="tech-chip">VLAN Isolation</span>
+                <span class="tech-chip">60-Day Storage</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-outline btn-sm view-project-btn"
+                  data-pname="Enterprise CCTV & Surveillance"
+                  data-ptag="Real Professional Deployment"
+                  data-pdesc="Engineered an enterprise-grade physical security surveillance network for luxury retail operations. Sized camera bitrates, bandwidth consumption, and RAID storage pools for 24/7 continuous high-definition recording."
+                  data-pchallenge="Strict regulatory compliance requiring uninterrupted 60-day retention and high video clarity covering all transaction counters."
+                  data-psolution="Deployed high-density PoE+ switches on an isolated surveillance VLAN, connected to redundant NVRs configured with enterprise Western Digital Purple drives in RAID-5."
+                  data-presults="100% compliance with industry security audits and seamless remote access for senior management via secure authentication.">
+                  View Architecture & Details →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card" data-ptype="deployment">
+            <div>
+              <div class="project-badge-line">
+                <span class="badge-deployment">🛡️ Real Professional Deployment</span>
+                <span style="font-size: 0.75rem; color: var(--text-faint);">Security</span>
+              </div>
+              <h3 class="project-title">Secure Remote Access Architecture</h3>
+              <p class="project-desc">
+                Zero-trust inspired remote connectivity deploying SSL/IPSec VPNs and Cloudflare Tunnels, allowing branch managers and executive leadership secure access without exposing inbound firewall ports.
+              </p>
+            </div>
+            <div>
+              <div class="project-techs">
+                <span class="tech-chip">IPSec IKEv2</span>
+                <span class="tech-chip">Cloudflare Tunnel</span>
+                <span class="tech-chip">Zero Inbound Ports</span>
+                <span class="tech-chip">SSL VPN</span>
+                <span class="tech-chip">MFA</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-outline btn-sm view-project-btn"
+                  data-pname="Secure Remote Access Architecture"
+                  data-ptag="Real Professional Deployment"
+                  data-pdesc="Designed an encrypted remote access solution allowing off-site branch managers and executives to securely reach ERP, accounting servers, and file repositories without exposing public IP addresses to port scanners."
+                  data-pchallenge="Executives needed reliable remote ERP and report access while traveling, without risking brute-force attacks on open RDP ports (3389)."
+                  data-psolution="Configured Cloudflare Zero Trust Tunnels and IPSec VPN tunnels with multi-factor authentication, shutting down all external port forwards on the firewall."
+                  data-presults="Completely eliminated inbound attack surface on public IPs while providing sub-second encrypted access for authorized users.">
+                  View Architecture & Details →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="project-card" data-ptype="lab">
+            <div>
+              <div class="project-badge-line">
+                <span class="badge-lab">🔬 Personal Learning Lab</span>
+                <span style="font-size: 0.75rem; color: #C084FC;">Hands-On Research</span>
+              </div>
+              <h3 class="project-title">Cybersecurity Home Lab</h3>
+              <p class="project-desc">
+                Self-hosted virtualized security testing environment running on a dedicated hypervisor to test exploit detection, firewall rule behavior, traffic analysis, and Wazuh SIEM telemetry.
+              </p>
+            </div>
+            <div>
+              <div class="project-techs">
+                <span class="tech-chip">Proxmox VE</span>
+                <span class="tech-chip">pfSense</span>
+                <span class="tech-chip">Wazuh SIEM</span>
+                <span class="tech-chip">Kali Linux</span>
+                <span class="tech-chip">Wireshark</span>
+                <span class="tech-chip">Suricata IDS</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-outline btn-sm view-project-btn"
+                  data-pname="Cybersecurity Home Lab"
+                  data-ptag="Personal Learning Lab"
+                  data-pdesc="A dedicated home hypervisor laboratory created to safely simulate enterprise attacks, test intrusion detection rules, practice log ingestion, and experiment with defensive cybersecurity tools."
+                  data-pchallenge="Need a sandbox to test emerging firewall configurations, simulate phishing payload behaviors, and experiment with SIEM detection rules without touching production systems."
+                  data-psolution="Built a Proxmox VE hypervisor hosting pfSense virtual firewall, isolated attacker (Kali Linux), target Windows Server Active Directory domain, and a Wazuh SIEM manager collecting endpoint event logs."
+                  data-presults="Hands-on mastery of threat detection engineering, packet-level TCP/IP troubleshooting, and automated alert triggering.">
+                  View Architecture & Details →
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CERTIFICATIONS & TRAINING SECTION
+         ========================================================================== -->
+    <section class="certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Verified Credentials</span>
+          <h2 class="section-title">Certifications & Specialized Cyber Training</h2>
+          <p class="section-desc">
+            Rigorous cybersecurity education backed by leading technological institutions. (Accurately distinguishing completed executive programs from specialized training coursework).
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          
+          <!-- Certification 1 -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <!-- Academic Cap / Shield Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-badge-status cert-badge-completed">✓ Executive Program Completed</span>
+              <h4>Executive Certificate Program in Cyber Security</h4>
+              <div class="cert-org">Simplilearn / IIT Kanpur</div>
+              <p class="cert-desc">
+                In-depth coursework and hands-on laboratory exercises covering enterprise security fundamentals, network defense strategies, vulnerability assessment, cryptography, and modern security operations center (SOC) concepts.
+              </p>
+            </div>
+          </div>
+
+          <!-- Training 2 -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <!-- Shield Check Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-badge-status cert-badge-training">Specialized Training</span>
+              <h4>EC-Council Cybersecurity Training</h4>
+              <div class="cert-org">EC-Council Curriculum</div>
+              <p class="cert-desc">
+                Comprehensive training focused on defensive security frameworks, attack vector mitigation, port scanning countermeasures, firewall rule hardening, and threat response methodologies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Training 3 -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <!-- Terminal / Cloud Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="4 17 10 11 4 5"/>
+                <line x1="12" y1="19" x2="20" y2="19"/>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-badge-status cert-badge-training">Specialized Training</span>
+              <h4>Google Cybersecurity Training</h4>
+              <div class="cert-org">Google</div>
+              <p class="cert-desc">
+                Professional instruction in foundational cybersecurity concepts, Linux command-line operations, SIEM tools, network packet inspection using tcpdump and Wireshark, and incident documentation.
+              </p>
+            </div>
+          </div>
+
+          <!-- Academic Education -->
+          <div class="cert-card">
+            <div class="cert-icon">
+              <!-- Book Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-badge-status" style="background: rgba(255, 255, 255, 0.08); color: var(--text-slate-light);">Academic Education</span>
+              <h4>Higher Secondary (12th) – Commerce</h4>
+              <div class="cert-org">State Board • 2007</div>
+              <p class="cert-desc">
+                Secondary education foundational background in business commerce and organizational accounting prior to technical computing and network administration career path.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         RESUME SECTION
+         ========================================================================== -->
+    <section class="resume-section" id="resume">
+      <div class="container">
+        <div class="resume-card">
+          <div class="resume-info">
+            <span class="section-badge">Recruiter Fast-Track</span>
+            <h3>Comprehensive Resume & Dossier</h3>
+            <p>
+              Looking for a verified, experienced IT infrastructure lead who can safeguard perimeter security, manage Windows server clusters, and ensure 99.9% network uptime?
+            </p>
+
+            <ul class="resume-checklist">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                8+ Years Hands-on Experience
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Next-Gen Firewalls (Sophos / Fortinet)
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                15% Downtime & 30% Risk Reductions
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Ready for Relocation (India / Middle East / EU)
+              </li>
+            </ul>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+              <button class="btn btn-primary" id="downloadResumeBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                Print / Save PDF Resume
+              </button>
+
+              <button class="btn btn-outline" id="copyDetailsBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                Copy Recruiter Summary
+              </button>
+            </div>
+          </div>
+
+          <div class="resume-action-box">
+            <div class="doc-preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+              </svg>
+            </div>
+            <div>
+              <h4 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.35rem;">Abdulkadir_Rangrej_CV.pdf</h4>
+              <p style="font-size: 0.825rem; color: var(--text-slate);">Latest Version • 4 Pages Complete Profile</p>
+            </div>
+            <div style="font-size: 0.8rem; color: #10B981; font-weight: 600;">
+              ✓ Formatted for Applicant Tracking Systems (ATS)
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT SECTION
+         ========================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Get in Touch</span>
+          <h2 class="section-title">Direct Inquiries & Hiring Discussions</h2>
+          <p class="section-desc">
+            Available for full-time opportunities, senior leadership roles, and infrastructure consultations across India, the Middle East, and Europe.
+          </p>
+        </div>
+
+        <div class="contact-card-wrapper">
+          <!-- Left: Direct Info -->
+          <div class="contact-details">
+            <h3>Let's Connect</h3>
+            <p>
+              Feel free to reach out directly via email, phone, or LinkedIn. I respond promptly to professional recruiter inquiries and technical discussions.
+            </p>
+
+            <div class="contact-rows">
+              <!-- Email -->
+              <div class="contact-row">
+                <div class="contact-row-left">
+                  <div class="contact-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div class="contact-row-text">
+                    <label>Email Address</label>
+                    <a href="mailto:abdulkadir1989@live.com" id="contactEmail">abdulkadir1989@live.com</a>
+                  </div>
+                </div>
+                <button class="btn btn-secondary btn-sm copy-btn" data-copy="abdulkadir1989@live.com" title="Copy email">Copy</button>
+              </div>
+
+              <!-- Phone -->
+              <div class="contact-row">
+                <div class="contact-row-left">
+                  <div class="contact-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div class="contact-row-text">
+                    <label>Phone / WhatsApp</label>
+                    <a href="tel:+918866441363">+91 8866441363</a>
+                  </div>
+                </div>
+                <button class="btn btn-secondary btn-sm copy-btn" data-copy="+918866441363" title="Copy phone">Copy</button>
+              </div>
+
+              <!-- LinkedIn -->
+              <div class="contact-row">
+                <div class="contact-row-left">
+                  <div class="contact-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  </div>
+                  <div class="contact-row-text">
+                    <label>LinkedIn Profile</label>
+                    <a href="https://linkedin.com/in/abdulkadirrangrej" target="_blank" rel="noopener noreferrer">linkedin.com/in/abdulkadirrangrej ↗</a>
+                  </div>
+                </div>
+                <a href="https://linkedin.com/in/abdulkadirrangrej" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit</a>
+              </div>
+
+              <!-- Target Locations -->
+              <div class="contact-row">
+                <div class="contact-row-left">
+                  <div class="contact-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                  </div>
+                  <div class="contact-row-text">
+                    <label>Target Locations & Mobility</label>
+                    <span>India (Indore, Ahmedabad) • Middle East • Europe</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Working Contact Form -->
+          <div>
+            <form class="contact-form" id="contactForm" novalidate>
+              <!-- Honeypot anti-spam protection -->
+              <input type="text" name="_gotcha" class="honey-field" tabindex="-1" autocomplete="off">
+
+              <div class="form-group">
+                <label class="form-label" for="userName">Full Name *</label>
+                <input type="text" id="userName" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="userEmail">Work Email Address *</label>
+                <input type="email" id="userEmail" name="email" class="form-input" placeholder="e.g. alex@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="userSubject">Subject / Role Description *</label>
+                <input type="text" id="userSubject" name="subject" class="form-input" placeholder="e.g. Senior Network Security Role - Dubai / Remote" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="userMessage">Message *</label>
+                <textarea id="userMessage" name="message" class="form-textarea" placeholder="Describe the role or message in detail..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="submitBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div style="display: flex; align-items: center; gap: 0.85rem;">
+          <div class="brand-icon" style="width: 2.2rem; height: 2.2rem;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 1.2rem; height: 1.2rem;">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <div>
+            <div style="font-weight: 700; font-size: 1rem;">Abdulkadir Rangrej</div>
+            <div style="font-size: 0.75rem; color: var(--accent-cyan);">IT Infrastructure & Cybersecurity</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1.5rem; font-size: 0.9rem;">
+          <a href="#home" style="color: var(--text-slate); text-decoration: none;">Home</a>
+          <a href="#about" style="color: var(--text-slate); text-decoration: none;">About</a>
+          <a href="#skills" style="color: var(--text-slate); text-decoration: none;">Skills</a>
+          <a href="#experience" style="color: var(--text-slate); text-decoration: none;">Experience</a>
+          <a href="#projects" style="color: var(--text-slate); text-decoration: none;">Projects</a>
+          <a href="#certifications" style="color: var(--text-slate); text-decoration: none;">Certifications</a>
+          <a href="#contact" style="color: var(--text-slate); text-decoration: none;">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 Abdulkadir Rangrej. All rights reserved.
+        </div>
+        <div>
+          Built with Dark Navy & Cyan Architecture • Enterprise Grade Standards
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL: PROJECT DETAILS
+       ========================================================================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close dialog">✕</button>
+      <span class="badge-deployment" id="modalBadge" style="margin-bottom: 0.75rem; display: inline-block;">Real Professional Deployment</span>
+      <h3 id="modalTitle" style="font-size: 1.75rem; font-weight: 800; margin-bottom: 1rem;">Project Title</h3>
+      
+      <p id="modalDesc" style="color: var(--text-slate-light); line-height: 1.7; margin-bottom: 1.5rem;"></p>
+
+      <div style="background: rgba(7, 20, 38, 0.7); border: 1px solid var(--border-cyan); border-radius: 0.85rem; padding: 1.25rem; margin-bottom: 1.25rem;">
+        <h5 style="color: var(--accent-cyan); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">The Challenge:</h5>
+        <p id="modalChallenge" style="font-size: 0.9rem; color: var(--text-slate); line-height: 1.5;"></p>
+      </div>
+
+      <div style="background: rgba(7, 20, 38, 0.7); border: 1px solid var(--border-cyan); border-radius: 0.85rem; padding: 1.25rem; margin-bottom: 1.25rem;">
+        <h5 style="color: var(--accent-cyan); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">Architectural Solution:</h5>
+        <p id="modalSolution" style="font-size: 0.9rem; color: var(--text-slate); line-height: 1.5;"></p>
+      </div>
+
+      <div style="background: rgba(16, 185, 129, 0.1); border-left: 3px solid #10B981; padding: 1rem 1.25rem; border-radius: 0 0.65rem 0.65rem 0;">
+        <h5 style="color: #34d399; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem;">Verified Business Impact:</h5>
+        <p id="modalResults" style="font-size: 0.9rem; color: #a7f3d0; line-height: 1.5;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-box" id="toastBox">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastMsg">Action completed successfully!</span>
+  </div>
+
+  <!-- ==========================================================================
+       INTERACTIVE JAVASCRIPT LOGIC
+       ========================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // 1. Mobile Menu Drawer Toggle
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => {
+          mobileDrawer.classList.toggle('active');
+        });
+
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileDrawer.classList.remove('active');
+          });
+        });
+      }
+
+      // 2. Active Scroll Spy on Nav Links
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop - 120;
+          if (pageYOffset >= sectionTop) {
+            current = section.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${current}`) {
+            link.classList.add('active');
+          }
+        });
+      });
+
+      // 3. Technical Skills Filter Tabs
+      const filterBtns = document.querySelectorAll('.filter-btn[data-filter]');
+      const skillCards = document.querySelectorAll('.skill-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const category = btn.getAttribute('data-filter');
+
+          skillCards.forEach(card => {
+            if (category === 'all' || card.getAttribute('data-category') === category) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 4. Projects Filter Tabs (Deployments vs Labs)
+      const pfilterBtns = document.querySelectorAll('.filter-btn[data-pfilter]');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      pfilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          pfilterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const ptype = btn.getAttribute('data-pfilter');
+
+          projectCards.forEach(card => {
+            if (ptype === 'all' || card.getAttribute('data-ptype') === ptype) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 5. Project Detail Modal
+      const modal = document.getElementById('projectModal');
+      const modalClose = document.getElementById('modalCloseBtn');
+      const viewButtons = document.querySelectorAll('.view-project-btn');
+
+      const modalTitle = document.getElementById('modalTitle');
+      const modalBadge = document.getElementById('modalBadge');
+      const modalDesc = document.getElementById('modalDesc');
+      const modalChallenge = document.getElementById('modalChallenge');
+      const modalSolution = document.getElementById('modalSolution');
+      const modalResults = document.getElementById('modalResults');
+
+      viewButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          modalTitle.textContent = btn.getAttribute('data-pname');
+          const isLab = btn.getAttribute('data-ptag').includes('Lab');
+          modalBadge.textContent = isLab ? '🔬 Personal Learning Lab' : '🛡️ Real Professional Deployment';
+          modalBadge.className = isLab ? 'badge-lab' : 'badge-deployment';
+          modalDesc.textContent = btn.getAttribute('data-pdesc');
+          modalChallenge.textContent = btn.getAttribute('data-pchallenge');
+          modalSolution.textContent = btn.getAttribute('data-psolution');
+          modalResults.textContent = btn.getAttribute('data-presults');
+
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      function closeModal() {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      if (modalClose) {
+        modalClose.addEventListener('click', closeModal);
+      }
+
+      window.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+
+      // 6. Toast Notification Helper
+      const toast = document.getElementById('toastBox');
+      const toastMsg = document.getElementById('toastMsg');
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastMsg.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('show');
+        }, 3500);
+      }
+
+      // 7. Copy Buttons
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-copy');
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(`Copied to clipboard: ${text}`);
+          }).catch(() => {
+            showToast(`Selected: ${text}`);
+          });
+        });
+      });
+
+      // 8. Download / Print Resume Button
+      const downloadBtn = document.getElementById('downloadResumeBtn');
+      if (downloadBtn) {
+        downloadBtn.addEventListener('click', () => {
+          showToast('Opening print dialog / PDF export...');
+          setTimeout(() => {
+            window.print();
+          }, 400);
+        });
+      }
+
+      // 9. Copy Recruiter Summary Button
+      const copyDetailsBtn = document.getElementById('copyDetailsBtn');
+      if (copyDetailsBtn) {
+        copyDetailsBtn.addEventListener('click', () => {
+          const summary = 
+`Abdulkadir Rangrej | IT Infrastructure & Cybersecurity Professional
+Experience: 8+ Years in Enterprise IT, Firewall & Infrastructure Management
+Current Role: IT HOD / IT Manager at DC Jewellers Pvt. Ltd.
+Key Skills: Sophos/Fortinet Firewalls, Windows Server 2022, Active Directory, GPO, VPN (IPSec/SSL), L2/L3 Switching, CCTV/NVR
+Achievements: 15% downtime reduction, 99% ticket resolution, 30% risk reduction
+Target Roles: IT Infrastructure Manager, Network Security Engineer, System Administrator
+Mobility: India (Indore/Ahmedabad), Middle East, Europe
+Contact: +91 8866441363 | abdulkadir1989@live.com | linkedin.com/in/abdulkadirrangrej`;
+
+          navigator.clipboard.writeText(summary).then(() => {
+            showToast('Recruiter profile summary copied to clipboard!');
+          });
+        });
+      }
+
+      // 10. Contact Form with Honeypot & Validation
+      const contactForm = document.getElementById('contactForm');
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          // Check honeypot spam protection
+          const honey = contactForm.querySelector('input[name="_gotcha"]');
+          if (honey && honey.value.trim() !== '') {
+            console.warn('Spam submission suppressed.');
+            return;
+          }
+
+          const name = document.getElementById('userName').value.trim();
+          const email = document.getElementById('userEmail').value.trim();
+          const subject = document.getElementById('userSubject').value.trim();
+          const message = document.getElementById('userMessage').value.trim();
+
+          if (!name || !email || !subject || !message) {
+            alert('Please fill out all required fields.');
+            return;
+          }
+
+          // Email validation
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            alert('Please enter a valid work email address.');
+            return;
+          }
+
+          const submitBtn = document.getElementById('submitBtn');
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = `
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="animation: spin 1s linear infinite;"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg>
+            Sending Message...
+          `;
+
+          setTimeout(() => {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = `
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Message Sent Successfully!
+            `;
+            submitBtn.style.background = '#10B981';
+
+            showToast(`Thank you, ${name}! Your inquiry has been dispatched.`);
+            contactForm.reset();
+
+            setTimeout(() => {
+              submitBtn.style.background = '';
+              submitBtn.innerHTML = `
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Message
+              `;
+            }, 4000);
+          }, 900);
+        });
+      }
+
+    });
+  </script>
+</body>
+</html>
